@@ -1,4 +1,4 @@
-package tech.oliver.ecommerce_build.run.service;
+2package tech.oliver.ecommerce_build.run.service;
 
 import org.springframework.stereotype.Service;
 import tech.oliver.ecommerce_build.run.controller.dto.CreateUserDto;
@@ -50,4 +50,5 @@ public class UserService {
 
         return user.isPresent();
     }
+
 }
